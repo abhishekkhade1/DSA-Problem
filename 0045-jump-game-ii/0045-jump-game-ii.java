@@ -1,32 +1,23 @@
-
 class Solution {
     public int jump(int[] nums) {
-        int[] dp = new int[nums.length];
-        Arrays.fill(dp, -1);
+        int jumps = 0;
+        int l = 0, r = 0;
 
-        return helper(nums, 0, dp);
-    }
+        while(r < nums.length -1){
 
-    public int helper(int[] nums, int pos, int[] dp) {
+            int farthest = 0;
 
-        if (pos >= nums.length - 1) return 0;
-
-        if (dp[pos] != -1) return dp[pos];
-
-        int count = Integer.MAX_VALUE;
-
-        for (int i = 1; i <= nums[pos]; i++) {
-
-            if (pos + i < nums.length) {
-
-                int jumps = helper(nums, pos + i, dp);
-
-                if (jumps != Integer.MAX_VALUE) {
-                    count = Math.min(count, jumps + 1);
-                }
+            for(int i = l ; i <= r; i++){
+                // if( i+nums[i] < nums.length)
+                farthest = Math.max( farthest, i+nums[i]);
+               
             }
-        }
 
-        return dp[pos] = count;
+            l = r+1;
+            r = farthest;
+            jumps++;
+
+        }
+        return jumps;
     }
 }
