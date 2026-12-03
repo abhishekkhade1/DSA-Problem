@@ -1,23 +1,23 @@
 class Solution {
     public int[][] merge(int[][] intervals) {
-        Arrays.sort(intervals, (a,b) -> Integer.compare(a[0],b[0]));
 
-        ArrayList<int[]> ans = new ArrayList<>();
+        Arrays.sort(intervals, (a,b) -> Integer.compare(a[0], b[0]));
 
-        for(int[] interval: intervals){
+        ArrayList<int []> result  = new ArrayList<>();
 
-            // No Overlap
-            if(ans.isEmpty() || interval[0] > ans.get(ans.size()-1)[1]){
-                ans.add(new int[]{interval[0], interval[1]});
+        for(int[] interval:intervals){
+
+            if(result.isEmpty() || interval[0] > result.get(result.size()-1)[1]){
+                result.add(new int[] {interval[0], interval[1]});
             }
-            // Overlap
             else{
-                int[] last = ans.get(ans.size()-1);
+
+                int [] last = result.get(result.size()-1);
 
                 last[1] = Math.max(last[1], interval[1]);
             }
         }
 
-        return ans.toArray(new int[ans.size()][]);
+        return result.toArray(new int[result.size()][]);
     }
 }
