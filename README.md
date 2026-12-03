@@ -144,3 +144,27 @@ This repository is meant to help with structured DSA practice and interview prep
 
 ## Contributing
 If you want to add more problems, improve explanations, or fix solutions, feel free to contribute by creating a new folder and updating the repository structure.
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Depth-First Search
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/abhishekkhade1/DSA-Problem/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/abhishekkhade1/DSA-Problem/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Graph Theory
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/abhishekkhade1/DSA-Problem/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Topological Sort
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/abhishekkhade1/DSA-Problem/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/abhishekkhade1/DSA-Problem/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+<!---LeetCode Topics End-->
