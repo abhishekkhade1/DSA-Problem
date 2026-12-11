@@ -150,14 +150,17 @@ If you want to add more problems, improve explanations, or fix solutions, feel f
 ## Depth-First Search
 |  |
 | ------- |
+| [0547-number-of-provinces](https://github.com/abhishekkhade1/DSA-Problem/tree/master/0547-number-of-provinces) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/abhishekkhade1/DSA-Problem/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0547-number-of-provinces](https://github.com/abhishekkhade1/DSA-Problem/tree/master/0547-number-of-provinces) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/abhishekkhade1/DSA-Problem/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Graph Theory
 |  |
 | ------- |
+| [0547-number-of-provinces](https://github.com/abhishekkhade1/DSA-Problem/tree/master/0547-number-of-provinces) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/abhishekkhade1/DSA-Problem/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Topological Sort
 |  |
@@ -167,4 +170,8 @@ If you want to add more problems, improve explanations, or fix solutions, feel f
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/abhishekkhade1/DSA-Problem/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Union-Find
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/abhishekkhade1/DSA-Problem/tree/master/0547-number-of-provinces) |
 <!---LeetCode Topics End-->
