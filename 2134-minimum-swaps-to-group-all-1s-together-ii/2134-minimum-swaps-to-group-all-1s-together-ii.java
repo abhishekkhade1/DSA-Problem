@@ -2,17 +2,28 @@ class Solution {
     public int minSwaps(int[] nums) {
         int k = Arrays.stream(nums).sum(); //size for window
         int n = nums.length;
-        int cnt = 0;
 
-        for (int i = 0; i < k; ++i) {
-            cnt += nums[i];
-        }
+        if(k == 0 || k == n) return 0;
 
-        int mx = cnt;
-        for (int i = k; i < n + k; i++) {
-            cnt += nums[i % n] - nums[(i - k + n) % n];
-            mx = Math.max(mx, cnt);
+        int i = 0;
+        int j = 0;
+        int maxCount = 0;
+        int currOnes = 0;
+
+        while(j < n*2){
+
+            if(nums[j % n] == 1){
+                currOnes++;
+            }
+
+            if(j - i + 1 > k){
+                currOnes -= nums[i%n];
+                i++;
+            }
+            maxCount = Math.max(currOnes, maxCount);
+            j++;
         }
-        return k - mx;
+        return k - maxCount;
+
     }
 }
