@@ -162,6 +162,7 @@ If you want to add more problems, improve explanations, or fix solutions, feel f
 | ------- |
 | [0547-number-of-provinces](https://github.com/abhishekkhade1/DSA-Problem/tree/master/0547-number-of-provinces) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/abhishekkhade1/DSA-Problem/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1791-find-center-of-star-graph](https://github.com/abhishekkhade1/DSA-Problem/tree/master/1791-find-center-of-star-graph) |
 ## Topological Sort
 |  |
 | ------- |
